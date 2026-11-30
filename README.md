@@ -1,8 +1,8 @@
 # The Funniest Thing Your Washing Machine Would Say
 
-[![Prize: $2 winner-takes-all](https://img.shields.io/badge/prize-%242%20winner--takes--all-brightgreen)](https://make.fun/competitions/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3)
-[![Bounty: The Funniest Thing Your Washing Machine Would Say](https://img.shields.io/badge/bounty-make.fun-blue)](https://make.fun/competitions/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3)
-[![Entry: 107 characters](https://img.shields.io/badge/entry-107%20chars-orange)](https://make.fun/competitions/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3)
+[![make.fun · u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3)
+[![rank](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3/gp897318-beep/g290-washing-machine-says/rank.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3)
+[![reward](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3/gp897318-beep/g290-washing-machine-says/reward.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3)
 
 A [make.fun](https://make.fun/competitions/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3) entry for the competition **"The Funniest Thing Your Washing Machine Would Say"** — one short first-person line from the washing machine, judged pairwise by an AI comedy judge.
 
