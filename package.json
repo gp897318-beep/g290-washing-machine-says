@@ -1,0 +1,13 @@
+{
+  "name": "g290-washing-machine-says",
+  "version": "1.0.0",
+  "description": "make.fun entry: the funniest thing your washing machine would say",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
